@@ -3,6 +3,7 @@
 | File | Purpose / provenance |
 | --- | --- |
 | `2026-11-01_wrop-demo.mp4` | Owner-supplied WROP demonstration video, original bytes preserved |
+| `solve-vision-with-code.jpg` | [Owner-selected Solve Vision with Code image](https://pbs.twimg.com/media/HYKEK2PXwAI4vq9?format=jpg&name=medium) |
 | `Haotian_Zhang_Resume.pdf` | Owner-approved two-page CV with corrected AUP/USC dates |
 | `profile.jpg` | Owner-supplied portrait, copied unchanged from Desktop/profile.jpg |
 | `inter-*.ttf`, `newsreader-*.ttf` | Google Fonts Inter and Newsreader, weights 400/500/600, locally bundled |
@@ -38,3 +39,5 @@ Project media © 2026 Hokin Deng, CC BY-NC 4.0, under the project's published li
 - 2026-11-06 — Swapped Berkeley/Yau awards; revised three WROP bullets from owner-provided contributions with grammatical refinement of Hugging Face recognition. Two-page PDF visually checked, eight links retained. Local website PDF synchronized; publication pending explicit approval.
 
 - 2026-11-06 — Owner explicitly approved publication of the revised Resume; publishing the reviewed PDF with Berkeley/Yau order swap and updated WROP contributions.
+
+- 2026-11-29 — Added the owner-selected Solve Vision with Code image to the homepage research card and checked desktop and mobile layouts.

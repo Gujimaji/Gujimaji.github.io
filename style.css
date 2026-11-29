@@ -127,3 +127,4 @@ footer,footer .footer-motto{font-size:15px;line-height:1.6}
 .paper h3{font-size:19px}
 
 .paper + .paper{margin-top:18px}
+.project-image{display:block;width:100%;height:auto;border-radius:8px}

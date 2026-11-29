@@ -110,3 +110,5 @@ GitHub Pages publishes the root of the `main` branch. Changes pushed to that bra
 - 2026-11-29 — Simplified the English wording of the three Solve Vision with Code research contributions and verified the two-page Resume. Pending publication.
 
 - 2026-11-29 — Restored the previous wording of the Solve Vision with Code contribution bullets for the approved release.
+
+- 2026-11-29 — Added the owner-selected Solve Vision with Code image to the homepage research card and checked desktop and mobile layouts.
