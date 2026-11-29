@@ -125,3 +125,5 @@ footer,footer .footer-motto{font-size:15px;line-height:1.6}
 @media(min-width:1001px){.layout{column-gap:24px}}
 .profile-links{font-size:16px}
 .paper h3{font-size:19px}
+
+.paper + .paper{margin-top:18px}

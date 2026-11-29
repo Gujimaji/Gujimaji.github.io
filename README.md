@@ -99,3 +99,14 @@ GitHub Pages publishes the root of the `main` branch. Changes pushed to that bra
 - 2026-11-06 — Swapped Berkeley/Yau awards; revised three WROP bullets from owner-provided contributions with grammatical refinement of Hugging Face recognition. Two-page PDF visually checked, eight links retained. Local website PDF synchronized; publication pending explicit approval.
 
 - 2026-11-06 — Owner explicitly approved publication of the revised Resume; publishing the reviewed PDF with Berkeley/Yau order swap and updated WROP contributions.
+
+
+- 2026-11-29 — Added Solve Vision with Code (arXiv:2611.34813) and its arXiv, project, and Hugging Face links to the local homepage and Resume. Verified the two-page Resume and its link annotations. Pending publication.
+
+- 2026-11-29 — Added Solve Vision with Code under Hippocampal in Research Experience and verified the revised two-page Resume. Pending publication.
+
+- 2026-11-29 — Expanded the Solve Vision with Code Research Experience entry with benchmark execution, score and failure analysis, and review of generated programs. Verified the two-page Resume. Pending publication.
+
+- 2026-11-29 — Simplified the English wording of the three Solve Vision with Code research contributions and verified the two-page Resume. Pending publication.
+
+- 2026-11-29 — Restored the previous wording of the Solve Vision with Code contribution bullets for the approved release.
