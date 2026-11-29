@@ -116,3 +116,5 @@ GitHub Pages publishes the root of the `main` branch. Changes pushed to that bra
 - 2026-11-29 — Kept both research cards in the same left-media, right-text layout on narrow screens.
 
 - 2026-11-29 — Restored the original WROP mobile layout and scoped the narrow-screen left-image layout to Solve Vision with Code.
+
+- 2026-11-29 — Updated the stylesheet version in the homepage and set a compact fallback size for the Solve Vision with Code image.
